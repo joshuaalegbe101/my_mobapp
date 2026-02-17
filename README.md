@@ -2,13 +2,13 @@
 ***
 
 ## Task
-TODO - What is the problem? And where is the challenge?
+Using the Google Playstore dataset, analyze the app market and detect trends correlated to popularity.
 
 ## Description
-TODO - How have you solved the problem?
+Once the dataset was downloaded, I removed invalid entries such as ones with ratings above 5 stars and duplicate entries. I also standardized the app size to Megabytes for all apps. I made several histograms depicting each genre and outputted the most popular apps on the market.
 
 ## Installation
-TODO - How to install your project? npm install? make? make re?
+Install Jupyter 
 
 ## Usage
 TODO - How does it work?
